@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palm TV - Creator Dashboard</title>
+    <script src='https://cdn.tailwindcss.com'></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background-color: #0f172a; color: #f8fafc; }
+    </style>
+</head>
+<body>
+    <div class="mobile-container md:max-w-md md:mx-auto">
+        <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-sm px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center">
+                <a href="index.html" class="text-white mr-4">
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <h1 class="font-bold text-lg">Creator Dashboard</h1>
+            </div>
+            <button class="text-white">
+                <i class="fas fa-cog"></i>
+            </button>
+        </header>
+        
+        <main class="pb-20 p-4">
+            <!-- Stats Overview -->
+            <div class="grid grid-cols-2 gap-4 mb-8">
+                <div class="bg-slate-800 rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-slate-400 text-sm">Total Views</span>
+                        <i class="fas fa-eye text-blue-400"></i>
+                    </div>
+                    <p class="text-2xl font-bold">1.2M</p>
+                    <p class="text-green-400 text-sm">+12.5% this month</p>
+                </div>
+                
+                <div class="bg-slate-800 rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-slate-400 text-sm">Earnings</span>
+                        <i class="fas fa-wallet text-green-400"></i>
+                    </div>
+                    <p class="text-2xl font-bold">₦ 85,240</p>
+                    <p class="text-green-400 text-sm">+₦12,450 this month</p>
+                </div>
+                
+                <div class="bg-slate-800 rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-slate-400 text-sm">Subscribers</span>
+                        <i class="fas fa-users text-purple-400"></i>
+                    </div>
+                    <p class="text-2xl font-bold">42.5K</p>
+                    <p class="text-green-400 text-sm">+2,150 this month</p>
+                </div>
+                
+                <div class="bg-slate-800 rounded-xl p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-slate-400 text-sm">Content</span>
+                        <i class="fas fa-video text-red-400"></i>
+                    </div>
+                    <p class="text-2xl font-bold">127</p>
+                    <p class="text-slate-400 text-sm">Videos</p>
+                </div>
+            </div>
+            
+            <!-- Quick Actions -->
+            <div class="mb-8">
+                <h3 class="font-bold mb-4">Quick Actions</h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <button class="bg-slate-800 rounded-xl p-4 flex flex-col items-center justify-center space-y-2 active:bg-slate-700">
+                        <div class="w-12 h-12 bg-blue-500/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-upload text-blue-400"></i>
+                        </div>
+                        <span class="font-medium">Upload</span>
+                    </button>
+                    
+                    <button class="bg-slate-800 rounded-xl p-4 flex flex-col items-center justify-center space-y-2 active:bg-slate-700">
+                        <div class="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-chart-line text-green-400"></i>
+                        </div>
+                        <span class="font-medium">Analytics</span>
+                    </button>
+                    
+                    <button class="bg-slate-800 rounded-xl p-4 flex flex-col items-center justify-center space-y-2 active:bg-slate-700">
+                        <div class="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-money-bill-wave text-purple-400"></i>
+                        </div>
+                        <span class="font-medium">Monetization</span>
+                    </button>
+                    
+                    <button class="bg-slate-800 rounded-xl p-4 flex flex-col items-center justify-center space-y-2 active:bg-slate-700">
+                        <div class="w-12 h-12 bg-amber-500/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-tools text-amber-400"></i>
+                        </div>
+                        <span class="font-medium">Settings</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Recent Earnings -->
+            <div class="mb-8">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold">Recent Earnings</h3>
+                    <button class="text-blue-400 text-sm">View Details</button>
+                </div>
+                
+                <div class="bg-slate-800 rounded-xl p-4">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h4 class="font-medium">The Last Journey</h4>
+                                <p class="text-slate-400 text-sm">45 min • 180.9K views</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="font-medium">₦ 24,150</p>
+                                <p class="text-green-400 text-sm">+12.5%</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h4 class="font-medium">Echoes of Time</h4>
+                                <p class="text-slate-400 text-sm">38 min • 210.3K views</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="font-medium">₦ 31,725</p>
+                                <p class="text-green-400 text-sm">+18.2%</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h4 class="font-medium">Digital Dreams</h4>
+                                <p class="text-slate-400 text-sm">52 min • 98.7K views</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="font-medium">₦ 14,805</p>
+                                <p class="text-green-400 text-sm">+8.7%</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 pt-6 border-t border-slate-700">
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold">Total Available</span>
+                            <span class="font-bold text-xl">₦ 85,240</span>
+                        </div>
+                        <button class="w-full mt-4 py-3 bg-blue-600 hover:bg-blue-700 rounded-xl font-medium">
+                            Request Payout
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Monetization Settings -->
+            <div>
+                <h3 class="font-bold mb-4">Monetization Settings</h3>
+                <div class="bg-slate-800 rounded-xl p-4 space-y-4">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h4 class="font-medium">Pay-per-view</h4>
+                            <p class="text-slate-400 text-sm">Charge for premium content</p>
+                        </div>
+                        <div class="relative">
+                            <input type="checkbox" id="ppv-toggle" class="sr-only" checked>
+                            <label for="ppv-toggle" class="block w-12 h-6 bg-blue-600 rounded-full cursor-pointer">
+                                <div class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition"></div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h4 class="font-medium">Channel Subscriptions</h4>
+                            <p class="text-slate-400 text-sm">Monthly recurring revenue</p>
+                        </div>
+                        <div class="relative">
+                            <input type="checkbox" id="subs-toggle" class="sr-only">
+                            <label for="subs-toggle" class="block w-12 h-6 bg-slate-700 rounded-full cursor-pointer">
+                                <div class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition"></div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h4 class="font-medium">Ad Revenue</h4>
+                            <p class="text-slate-400 text-sm">Earn from ads in your content</p>
+                        </div>
+                        <div class="relative">
+                            <input type="checkbox" id="ads-toggle" class="sr-only" checked>
+                            <label for="ads-toggle" class="block w-12 h-6 bg-blue-600 rounded-full cursor-pointer">
+                                <div class="dot absolute left-1 top-1 bg-white w-4 h-4 rounded-full transition"></div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Bottom Navigation -->
+        <nav class="fixed bottom-0 left-0 right-0 bg-slate-900 border-t border-slate-700 py-3 px-6 z-40 md:max-w-md md:mx-auto">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="flex flex-col items-center text-slate-400 hover:text-white">
+                    <i class="fas fa-home text-lg"></i>
+                    <span class="text-xs mt-1">Home</span>
+                </a>
+                <a href="player.html" class="flex flex-col items-center text-slate-400 hover:text-white">
+                    <i class="fas fa-play-circle text-lg"></i>
+                    <span class="text-xs mt-1">Watch</span>
+                </a>
+                <a href="channel.html" class="flex flex-col items-center text-slate-400 hover:text-white">
+                    <i class="fas fa-users text-lg"></i>
+                    <span class="text-xs mt-1">Channels</span>
+                </a>
+                <a href="wallet.html" class="flex flex-col items-center text-slate-400 hover:text-white">
+                    <i class="fas fa-wallet text-lg"></i>
+                    <span class="text-xs mt-1">Wallet</span>
+                </a>
+                <a href="creator.html" class="flex flex-col items-center text-blue-400">
+                    <i class="fas fa-chart-bar text-lg"></i>
+                    <span class="text-xs mt-1">Creator</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Toggle switch functionality
+            const toggles = document.querySelectorAll('input[type="checkbox"]');
+            
+            toggles.forEach(toggle => {
+                toggle.addEventListener('change', function() {
+                    const label = this.nextElementSibling;
+                    if (this.checked) {
+                        label.classList.remove('bg-slate-700');
+                        label.classList.add('bg-blue-600');
+                        label.querySelector('.dot').style.transform = 'translateX(24px)';
+                    } else {
+                        label.classList.remove('bg-blue-600');
+                        label.classList.add('bg-slate-700');
+                        label.querySelector('.dot').style.transform = 'translateX(0)';
+                    }
+                });
+                
+                // Initialize toggle positions
+                const label = toggle.nextElementSibling;
+                if (toggle.checked) {
+                    label.classList.add('bg-blue-600');
+                    label.querySelector('.dot').style.transform = 'translateX(24px)';
+                } else {
+                    label.classList.add('bg-slate-700');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
